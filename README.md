@@ -3,8 +3,9 @@
 
 ## 구성
 
-- `words/신조어.csv`, `words/고급단어.csv`, `words/감성단어.csv`, `words/감촉단어.csv`: 종류마다 파일 하나, 단어마다 한 줄.
-- 새 종류(예: 작가단어)가 생기면 `words/<종류>.csv` 파일을 더한다.
+- `words/new-words.csv`(신조어), `words/refined-words.csv`(고급단어), `words/emotion-words.csv`(감성단어), `words/texture-words.csv`(감촉단어): 종류마다 파일 하나, 단어마다 한 줄.
+- 새 종류(예: 작가단어)가 생기면 `words/` 아래 파일을 더한다.
+- `skills/korean-words/SKILL.md`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬.
 
 ## 열
 
@@ -34,3 +35,15 @@
 - 맞는 종류의 파일 끝에 한 줄을 더한다. 열 순서는 첫 줄과 같게, 쉼표나 따옴표가 든 값은 큰따옴표로 감싼다.
 - 뜻은 사전이나 기사에서 확인하고 출처URL을 남긴다. 확인하지 못한 말은 넣지 않는다.
 - 같은 단어가 이미 있는지 먼저 찾는다.
+
+## Claude 스킬로 쓰기
+
+- Claude Code: `skills/korean-words` 폴더를 `~/.claude/skills/` 아래에 복사한다.
+- Claude 앱: `skills/korean-words/SKILL.md` 를 스킬로 올린다.
+
+설치하면 한국어 글을 쓸 때마다 Claude가 이 저장소의 `words/` 파일을 읽고 낱말을 정한다. 스킬 없이 CSV만 가져다 써도 된다.
+
+## 알아둘 것
+
+- 뉘앙스, 주의, 브랜드사용, 감도는 수집한 사람의 판단이다. 사전 뜻은 출처URL에서 확인할 수 있다.
+- 신조어는 수명이 짧다. 수집일과 유행단계를 보고 쓴다.
