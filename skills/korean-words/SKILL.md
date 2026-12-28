@@ -18,6 +18,11 @@ description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카�
 | 고급단어 | `words/refined-words.csv` | 격을 올리거나 평가를 할 때 |
 | 작가단어 | `words/author-words.csv` | 문학적인 글, 에세이, 매거진 글에서 |
 | 신조어 | `words/new-words.csv` | 쓰라는 요청이 있을 때만 |
+| 순우리말 | `words/pure-korean-words.csv` | 우리말 결을 살리거나 낯선 낱말로 장면을 좁힐 때 |
+| 색빛단어 | `words/color-light-words.csv` | 색, 빛, 밝기, 그림자를 그릴 때 |
+| 소리단어 | `words/sound-words.csv` | 소리, 울림, 고요를 그릴 때 |
+| 음식단어 | `words/food-words.csv` | 맛, 향, 식감, 먹는 장면을 다룰 때 |
+| 공간계절단어 | `words/space-season-words.csv` | 장소의 분위기나 계절, 날씨를 실을 때 |
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
 
