@@ -33,6 +33,13 @@ description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카�
 | 시간단어 | `words/time-words.csv` | 하루의 때, 명절, 기념일, 지난날과 앞날을 다룰 때 |
 | 사물단어 | `words/object-words.csv` | 가구, 그릇, 문구, 집 안의 물건을 다룰 때 |
 | 자연단어 | `words/nature-words.csv` | 나무, 꽃, 동물, 하늘, 물을 그릴 때 |
+| 사람단어 | `words/people-words.csv` | 가족, 친구, 스승, 손님처럼 사람과 사이를 부르는 말을 고를 때 |
+| 몸단어 | `words/body-words.csv` | 얼굴, 손, 숨, 피로처럼 몸과 건강을 다룰 때 |
+| 장소단어 | `words/place-words.csv` | 집 안, 동네, 가게, 여행지를 알리거나 그릴 때 |
+| 일배움단어 | `words/work-study-words.csv` | 회사, 수업, 살림, 물건을 만들고 파는 일을 다룰 때 |
+| 생각말단어 | `words/thought-words.csv` | 이유, 결심, 조언, 대화처럼 생각과 말을 다룰 때 |
+| 상태단어 | `words/state-words.csv` | 크다, 낡다, 드물다처럼 크기, 정도, 상태를 말할 때 |
+| 여행놀이단어 | `words/leisure-words.csv` | 탈것, 나들이, 운동, 놀이, 책과 공연을 다룰 때 |
 | 외래어 | `words/loanwords.csv` | 한국어 대응어와 뉘앙스가 다른 외래어를 고를 때 |
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
