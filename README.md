@@ -16,6 +16,7 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
   - `pure-korean-words.csv`(순우리말), `color-light-words.csv`(색빛단어), `sound-words.csv`(소리단어), `food-words.csv`(음식단어), `space-season-words.csv`(공간계절단어), `loanwords.csv`(외래어)
   - `gesture-words.csv`(몸짓단어), `daily-life-words.csv`(생활단어)
   - `verb-words.csv`(움직임단어), `adverb-words.csv`(꾸밈단어), `notice-words.csv`(안내단어), `clothing-words.csv`(차림단어), `character-words.csv`(사람됨단어), `time-words.csv`(시간단어), `object-words.csv`(사물단어), `nature-words.csv`(자연단어)
+  - `people-words.csv`(사람단어), `body-words.csv`(몸단어), `place-words.csv`(장소단어), `work-study-words.csv`(일배움단어), `thought-words.csv`(생각말단어), `state-words.csv`(상태단어), `leisure-words.csv`(여행놀이단어)
 - `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말을 묶음별로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. `words/` 의 낱말이 바탕이고, 기준이 되는 고요, 적막, 여운만 더했다.
 - `plugins/korean-malmat/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
 - `plugins/korean-malmat/skills/korean-malmat/references/culture.md`: 높임, 부르는 말, 명절과 경조사 인사에 대해 출처를 확인한 참고 자료.
