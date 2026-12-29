@@ -65,10 +65,9 @@
 세심함,"감각인가, 꼼꼼함인가, 솜씨인가, 헤아림인가",세밀하다,자세하고 꼼꼼하다. 빠뜨린 것이 없다,"검토, 관찰, 기록","세밀한 검토, 세밀하게 파악하다",감정의 여린 움직임,author-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=441619&searchKeywordTo=3,2026-12-29
 세심함,"감각인가, 꼼꼼함인가, 솜씨인가, 헤아림인가",정교,솜씨가 정밀하다. 만든 물건에 드러난다,"세공, 새김, 문장 구조","정교하게 만들다, 정교하게 다듬다",사람의 마음씨,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=292596&searchKeywordTo=3,2026-12-29
 세심함,"감각인가, 꼼꼼함인가, 솜씨인가, 헤아림인가",사려,깊이 헤아리는 생각. 상대와 뒷일을 본다,사람,사려가 깊다,눈과 손의 꼼꼼함,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=167521&searchKeywordTo=3,2026-12-29
-어색함,"잘해서인가, 미안해서인가, 덜 친해서인가, 일부러 그러나",쑥스럽다,제 행동이 어쩐지 멋쩍다. 고백과 칭찬 앞에서 잘 나온다,"고백, 첫 인사, 웃음",쑥스러운 듯 얼굴을 붉히다,남에게 폐를 끼친 뒤,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=453518&searchKeywordTo=3,2026-12-29
-어색함,"잘해서인가, 미안해서인가, 덜 친해서인가, 일부러 그러나",겸연쩍다,쑥스럽거나 미안해서 어색하다. 실수 뒤의 웃음에 붙는다,"실수, 웃음",겸연쩍은 웃음,칭찬받은 기쁨,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=19647&searchKeywordTo=3,2026-12-29
-어색함,"잘해서인가, 미안해서인가, 덜 친해서인가, 일부러 그러나",서먹하다,아직 친하지 않아 어색하다. 두 사람 사이의 거리다,"만난 지 얼마 안 된 사이, 분위기",서먹한 사이,오래 아는 사이의 말 없음,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=447772&searchKeywordTo=3,2026-12-29
-어색함,"잘해서인가, 미안해서인가, 덜 친해서인가, 일부러 그러나",새초롬하다,조금 쌀쌀맞게 시치미를 뗀다,"얼굴, 표정",새초롬한 얼굴,정말 부끄러워하는 사람,pure-korean-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=182048&searchKeywordTo=3,2026-12-29
+어색함,"잘해서인가, 미안해서인가, 덜 친해서인가",쑥스럽다,제 행동이 어쩐지 멋쩍다. 고백과 칭찬 앞에서 잘 나온다,"고백, 첫 인사, 웃음",쑥스러운 듯 얼굴을 붉히다,남에게 폐를 끼친 뒤,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=453518&searchKeywordTo=3,2026-12-29
+어색함,"잘해서인가, 미안해서인가, 덜 친해서인가",겸연쩍다,쑥스럽거나 미안해서 어색하다. 실수 뒤의 웃음에 붙는다,"실수, 웃음",겸연쩍은 웃음,칭찬받은 기쁨,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=19647&searchKeywordTo=3,2026-12-29
+어색함,"잘해서인가, 미안해서인가, 덜 친해서인가",서먹하다,아직 친하지 않아 어색하다. 두 사람 사이의 거리다,"만난 지 얼마 안 된 사이, 분위기",서먹한 사이,오래 아는 사이의 말 없음,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=447772&searchKeywordTo=3,2026-12-29
 표면의 빛,"기운인가, 손때인가, 손질인가, 뿜는 빛인가",윤기,매끄럽게 도는 기운,"머리카락, 살결, 쌀밥",윤기가 흐르다,빛을 내뿜는 대상,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=261453&searchKeywordTo=3,2026-12-29
 표면의 빛,"기운인가, 손때인가, 손질인가, 뿜는 빛인가",반질반질하다,윤이 나고 매우 매끄럽다. 손때와 닳음에 잘 붙는다,"책상, 난간, 머리",손때가 묻어 반질반질하다,사람의 태도. 빤빤하다는 뜻이 된다,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=130617&searchKeywordTo=3,2026-12-29
 표면의 빛,"기운인가, 손때인가, 손질인가, 뿜는 빛인가",반들반들하다,윤이 날 만큼 매끄럽다. 닦고 기름칠한 뒤에 잘 붙는다,"마룻바닥, 장롱",반들반들하게 윤이 나다,거친 맛을 살리려는 물건,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=130642&searchKeywordTo=3,2026-12-29
@@ -203,10 +202,9 @@
 먹는 때,"날마다인가, 차린 것인가, 일하다인가, 군음식인가, 특별한가",새참,일하다 쉬며 먹는 음식,"논밭, 작업 중",새참을 먹다,쉬는 날의 간식,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=182072&searchKeywordTo=3,2026-12-29
 먹는 때,"날마다인가, 차린 것인가, 일하다인가, 군음식인가, 특별한가",주전부리,때 없이 먹는 군음식,"시장, 겨울밤",주전부리를 사다,제대로 차린 식사,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=308377&searchKeywordTo=3,2026-12-29
 먹는 때,"날마다인가, 차린 것인가, 일하다인가, 군음식인가, 특별한가",별미,늘 먹지 않아 반가운 맛,"제철, 지역",겨울 별미,날마다 먹는 음식,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=433180&searchKeywordTo=3,2026-12-29
-세월이 묻은 것,"만져서인가, 볕 때문인가, 마음인가, 집인가",손때,오래 만져 길이 든 흔적,"책, 나무, 도구",손때 묻은 책,"새 물건, 깨끗해야 하는 물건",pure-korean-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=194986&searchKeywordTo=3,2026-12-29
-세월이 묻은 것,"만져서인가, 볕 때문인가, 마음인가, 집인가",바래다,볕에 색이 옅어지다,"사진, 표지, 천",빛바랜 사진,색이 선명한 것,color-light-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=428753&searchKeywordTo=3,2026-12-29
-세월이 묻은 것,"만져서인가, 볕 때문인가, 마음인가, 집인가",정들다,오래 지내 마음이 붙다,"집, 동네, 물건",정든 집,처음 만난 것,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=482885&searchKeywordTo=3,2026-12-29
-세월이 묻은 것,"만져서인가, 볕 때문인가, 마음인가, 집인가",고택,오래된 집,"지역, 숙소",고택의 마루,새로 지은 한옥,space-season-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=393625&searchKeywordTo=3,2026-12-29
+세월이 묻은 것,"만져서인가, 볕 때문인가, 집인가",손때,오래 만져 길이 든 흔적,"책, 나무, 도구",손때 묻은 책,"새 물건, 깨끗해야 하는 물건",pure-korean-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=194986&searchKeywordTo=3,2026-12-29
+세월이 묻은 것,"만져서인가, 볕 때문인가, 집인가",바래다,볕에 색이 옅어지다,"사진, 표지, 천",빛바랜 사진,색이 선명한 것,color-light-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=428753&searchKeywordTo=3,2026-12-29
+세월이 묻은 것,"만져서인가, 볕 때문인가, 집인가",고택,오래된 집,"지역, 숙소",고택의 마루,새로 지은 한옥,space-season-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=393625&searchKeywordTo=3,2026-12-29
 머물 곳,"감싸이나, 작은가, 사람이 적은가, 먼가",아늑하다,감싸인 듯 편안하다,"방, 다락, 품",아늑한 방,넓고 트인 곳,space-season-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=447113&searchKeywordTo=3,2026-12-29
 머물 곳,"감싸이나, 작은가, 사람이 적은가, 먼가",아담하다,알맞게 작다,"집, 정원, 가게",아담한 방,좁아서 불편한 곳,space-season-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=450447&searchKeywordTo=3,2026-12-29
 머물 곳,"감싸이나, 작은가, 사람이 적은가, 먼가",한적하다,사람이 적어 조용하다,"마을, 바닷가, 평일",한적한 바닷가,사람이 몰리는 때,space-season-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=495639&searchKeywordTo=3,2026-12-29
@@ -217,10 +215,9 @@
 낮은 말소리,"누구에게 하나, 몇 사람인가, 차근차근한가",두런거리다,여럿이 낮게 이야기하다,"식구, 옆방, 저녁",두런거리는 소리,신나는 모임,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=413975&searchKeywordTo=3,2026-12-29
 낮은 말소리,"누구에게 하나, 몇 사람인가, 차근차근한가",조곤조곤,차근차근 낮게 말하는 모양,"설명, 인터뷰",조곤조곤 말하다,다투는 장면,pure-korean-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=302631&searchKeywordTo=3,2026-12-29
 낮은 말소리,"누구에게 하나, 몇 사람인가, 차근차근한가",나지막하다,소리가 꽤 낮다,"목소리, 노래",나지막한 목소리,들리지 않는 소리,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=58725&searchKeywordTo=3,2026-12-29
-북적임,"소리인가, 여럿의 말인가, 가락인가",떠들썩하다,여럿이 큰 소리로 떠들다,"잔치, 소문",떠들썩한 잔치,조용한 쉼,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=97727&searchKeywordTo=3,2026-12-29
-북적임,"소리인가, 여럿의 말인가, 가락인가",시끌벅적하다,사람도 소리도 많다,"시장, 축제",시끌벅적한 시장,작은 모임,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=206122&searchKeywordTo=3,2026-12-29
-북적임,"소리인가, 여럿의 말인가, 가락인가",왁자지껄하다,한꺼번에 지껄여 어수선하다,"교실, 친구들",왁자지껄한 저녁,차분한 식사,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=467642&searchKeywordTo=3,2026-12-29
-북적임,"소리인가, 여럿의 말인가, 가락인가",흥겹다,가락과 몸짓으로 신이 나다,"잔치, 노래",흥겨운 가락,소리만 큰 곳,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=506047&searchKeywordTo=3,2026-12-29
+북적임,"소리만 큰가, 사람도 많은가, 한꺼번에 떠드나",떠들썩하다,여럿이 큰 소리로 떠들다,"잔치, 소문",떠들썩한 잔치,조용한 쉼,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=97727&searchKeywordTo=3,2026-12-29
+북적임,"소리만 큰가, 사람도 많은가, 한꺼번에 떠드나",시끌벅적하다,사람도 소리도 많다,"시장, 축제",시끌벅적한 시장,작은 모임,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=206122&searchKeywordTo=3,2026-12-29
+북적임,"소리만 큰가, 사람도 많은가, 한꺼번에 떠드나",왁자지껄하다,한꺼번에 지껄여 어수선하다,"교실, 친구들",왁자지껄한 저녁,차분한 식사,sound-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=467642&searchKeywordTo=3,2026-12-29
 아이다움,"마음인가, 눈빛인가, 태도인가, 사람인가",천진하다,꾸밈없이 깨끗하다,"얼굴, 웃음",천진한 얼굴,어른,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=321078&searchKeywordTo=3,2026-12-29
 아이다움,"마음인가, 눈빛인가, 태도인가, 사람인가",장난기,장난이 섞인 기운,"눈빛, 말투",장난기 어린 눈,괴롭힘을 덮는 글,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=474871&searchKeywordTo=3,2026-12-29
 아이다움,"마음인가, 눈빛인가, 태도인가, 사람인가",어리광,귀염받으려는 말과 몸짓,"아이, 동물",어리광을 부리다,의젓한 모습,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=228047&searchKeywordTo=3,2026-12-29
