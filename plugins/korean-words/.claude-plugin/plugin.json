@@ -1,0 +1,10 @@
+{
+  "name": "korean-words",
+  "description": "한국어 글을 쓸 때 korean-words 어휘집을 읽어 낱말을 뜻, 뉘앙스, 주의에 맞게 쓴다.",
+  "author": {
+    "name": "gsuu"
+  },
+  "homepage": "https://github.com/gsuu/korean-words",
+  "repository": "https://github.com/gsuu/korean-words",
+  "license": "MIT"
+}
