@@ -16,6 +16,7 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
   - `pure-korean-words.csv`(순우리말), `color-light-words.csv`(색빛단어), `sound-words.csv`(소리단어), `food-words.csv`(음식단어), `space-season-words.csv`(공간계절단어), `loanwords.csv`(외래어)
 - `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말 99개를 21묶음으로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. `words/` 의 낱말이 바탕이고, 기준이 되는 고요, 적막, 여운만 더했다.
 - `plugins/korean-malmat/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
+- `plugins/korean-malmat/skills/korean-malmat/references/culture.md`: 높임, 부르는 말, 명절과 경조사 인사에 대해 출처를 확인한 참고 자료.
 - `.claude-plugin/marketplace.json`: 이 저장소를 Claude Code 플러그인 마켓플레이스로 등록하는 파일.
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
