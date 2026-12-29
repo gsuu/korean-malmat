@@ -1,10 +1,10 @@
 # korean-words
 
-**글에 꼭 맞는 우리말을 골라 드려요.**
-
 > 조용한 골목과 고즈넉한 골목, 그 차이를 아는 글쓰기.
 
-"조용한 골목"은 소리가 없는 골목이고, "고즈넉한 골목"은 마음까지 가라앉는 골목이다. 뜻이 비슷한 낱말도 느낌은 저마다 다르다.
+**korean-words는 한국어 글쓰기를 위한 어휘 선택 스킬입니다.** 낱말마다 뜻과 어감, 유의어와의 차이, 쓰임과 유의점을 출처와 함께 정리했습니다. 글의 목적과 문맥을 먼저 살핀 뒤, 그에 가장 알맞은 어휘를 제안합니다.
+
+A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synonyms to suggest the word that best fits the purpose and context of a text.
 
 한국어로 글을 쓰거나 고칠 때마다 사용할 수 있는 카피, 캡션, 카드뉴스, 매거진, 소개 글, 메일, 공지 등 모든 글에서 단어 어휘집을 읽어 낱말을 뜻, 뉘앙스, 주의에 맞게 쓴다.
 조금 더 글의 감도를 높이고 싶을 때 사용한다.
