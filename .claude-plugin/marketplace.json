@@ -8,7 +8,7 @@
     {
       "name": "korean-words",
       "source": "./plugins/korean-words",
-      "description": "한국어 글을 쓸 때 korean-words 어휘집을 읽어 낱말을 뜻, 뉘앙스, 주의에 맞게 쓴다."
+      "description": "글에 꼭 맞는 우리말을 골라 드려요. 한국어 글을 쓸 때 어휘집을 읽어 낱말을 뜻, 뉘앙스, 주의에 맞게 쓴다."
     }
   ]
 }
