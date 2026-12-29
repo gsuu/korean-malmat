@@ -23,6 +23,7 @@ description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카�
 | 소리단어 | `words/sound-words.csv` | 소리, 울림, 고요를 그릴 때 |
 | 음식단어 | `words/food-words.csv` | 맛, 향, 식감, 먹는 장면을 다룰 때 |
 | 공간계절단어 | `words/space-season-words.csv` | 장소의 분위기나 계절, 날씨를 실을 때 |
+| 외래어 | `words/loanwords.csv` | 한국어 대응어와 뉘앙스가 다른 외래어를 고를 때 |
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
 

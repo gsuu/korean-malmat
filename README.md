@@ -5,7 +5,7 @@
 
 - `words/`: 종류마다 CSV 파일 하나, 단어마다 한 줄.
   - `new-words.csv`(신조어), `refined-words.csv`(고급단어), `emotion-words.csv`(감성단어), `texture-words.csv`(감촉단어), `author-words.csv`(작가단어)
-  - `pure-korean-words.csv`(순우리말), `color-light-words.csv`(색빛단어), `sound-words.csv`(소리단어), `food-words.csv`(음식단어), `space-season-words.csv`(공간계절단어)
+  - `pure-korean-words.csv`(순우리말), `color-light-words.csv`(색빛단어), `sound-words.csv`(소리단어), `food-words.csv`(음식단어), `space-season-words.csv`(공간계절단어), `loanwords.csv`(외래어)
 - `skills/korean-words/SKILL.md`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬.
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
