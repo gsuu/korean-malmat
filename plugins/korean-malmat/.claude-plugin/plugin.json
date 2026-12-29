@@ -1,10 +1,11 @@
 {
-  "name": "korean-words",
+  "name": "korean-malmat",
   "description": "한국어 글쓰기를 위한 어휘 선택 스킬. 낱말의 뜻과 어감, 유의어와의 차이, 쓰임과 유의점을 살펴 글의 목적과 문맥에 가장 알맞은 어휘를 제안합니다.",
   "author": {
     "name": "gsuu"
   },
-  "homepage": "https://github.com/gsuu/korean-words",
-  "repository": "https://github.com/gsuu/korean-words",
-  "license": "MIT"
+  "homepage": "https://github.com/gsuu/korean-malmat",
+  "repository": "https://github.com/gsuu/korean-malmat",
+  "license": "MIT",
+  "displayName": "말맛"
 }

@@ -1,8 +1,8 @@
-# korean-words
+# 말맛 (korean-malmat)
 
 > 조용한 골목과 고즈넉한 골목, 그 차이를 아는 글쓰기.
 
-**korean-words는 한국어 글쓰기를 위한 어휘 선택 스킬입니다.** 낱말마다 뜻과 어감, 유의어와의 차이, 쓰임과 유의점을 출처와 함께 정리했습니다. 글의 목적과 문맥을 먼저 살핀 뒤, 그에 가장 알맞은 어휘를 제안합니다.
+**말맛은 한국어 글쓰기를 위한 어휘 선택 스킬입니다.** 낱말마다 뜻과 어감, 유의어와의 차이, 쓰임과 유의점을 출처와 함께 정리했습니다. 글의 목적과 문맥을 먼저 살핀 뒤, 그에 가장 알맞은 어휘를 제안합니다.
 
 A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synonyms to suggest the word that best fits the purpose and context of a text.
 
@@ -15,7 +15,7 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
   - `new-words.csv`(신조어), `refined-words.csv`(고급단어), `emotion-words.csv`(감성단어), `texture-words.csv`(감촉단어), `author-words.csv`(작가단어)
   - `pure-korean-words.csv`(순우리말), `color-light-words.csv`(색빛단어), `sound-words.csv`(소리단어), `food-words.csv`(음식단어), `space-season-words.csv`(공간계절단어), `loanwords.csv`(외래어)
 - `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말 99개를 21묶음으로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. `words/` 의 낱말이 바탕이고, 기준이 되는 고요, 적막, 여운만 더했다.
-- `plugins/korean-words/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
+- `plugins/korean-malmat/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
 - `.claude-plugin/marketplace.json`: 이 저장소를 Claude Code 플러그인 마켓플레이스로 등록하는 파일.
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
@@ -27,19 +27,19 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
 Claude Code에서는 마켓플레이스로 설치한다. 세션 안에서 한 줄이면 된다.
 
 ```
-/plugin install korean-words --marketplace gsuu/korean-words
+/plugin install korean-malmat --marketplace gsuu/korean-malmat
 ```
 
 두 단계로 나눠도 된다.
 
 ```
-/plugin marketplace add gsuu/korean-words
-/plugin install korean-words@korean-words
+/plugin marketplace add gsuu/korean-malmat
+/plugin install korean-malmat@korean-malmat
 ```
 
-- 스킬 설명이 바뀌었을 때 새로 받으려면 `/plugin marketplace update korean-words` 를 실행한다. `/plugin` 의 Marketplaces 에서 자동 업데이트를 켜 두면 알아서 받는다.
+- 스킬 설명이 바뀌었을 때 새로 받으려면 `/plugin marketplace update korean-malmat` 를 실행한다. `/plugin` 의 Marketplaces 에서 자동 업데이트를 켜 두면 알아서 받는다.
 - 단어는 업데이트할 필요가 없다. 스킬이 글을 쓸 때마다 이 저장소의 `words/` 파일을 읽는다.
-- Claude 앱에서는 `plugins/korean-words/skills/korean-words/SKILL.md` 를 스킬로 올린다.
+- Claude 앱에서는 `plugins/korean-malmat/skills/korean-malmat/SKILL.md` 를 스킬로 올린다.
 
 설치하면 한국어 글을 쓸 때마다 Claude가 이 저장소의 `words/` 파일을 읽고 낱말을 정한다. 스킬 없이 CSV만 가져다 써도 된다.
 
