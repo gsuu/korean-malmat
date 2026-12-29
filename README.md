@@ -1,4 +1,4 @@
-# korean-words
+# 말맛 (korean-malmat)
 
 > 조용한 골목과 고즈넉한 골목, 그 차이를 아는 글쓰기.
 
@@ -24,17 +24,17 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
 Claude Code에서는 마켓플레이스로 설치한다. 세션 안에서 한 줄이면 된다.
 
 ```
-/plugin install korean-malmat --marketplace gsuu/korean-words
+/plugin install korean-malmat --marketplace gsuu/korean-malmat
 ```
 
 두 단계로 나눠도 된다.
 
 ```
-/plugin marketplace add gsuu/korean-words
-/plugin install korean-malmat@korean-words
+/plugin marketplace add gsuu/korean-malmat
+/plugin install korean-malmat@korean-malmat
 ```
 
-- 스킬 설명이 바뀌었을 때 새로 받으려면 `/plugin marketplace update korean-words` 를 실행한다. `/plugin` 의 Marketplaces 에서 자동 업데이트를 켜 두면 알아서 받는다.
+- 스킬 설명이 바뀌었을 때 새로 받으려면 `/plugin marketplace update korean-malmat` 를 실행한다. `/plugin` 의 Marketplaces 에서 자동 업데이트를 켜 두면 알아서 받는다.
 - 단어는 업데이트할 필요가 없다. 스킬이 글을 쓸 때마다 이 저장소의 `words/` 파일을 읽는다.
 - Claude 앱에서는 `plugins/korean-malmat/skills/korean-malmat/SKILL.md` 를 스킬로 올린다.
 
