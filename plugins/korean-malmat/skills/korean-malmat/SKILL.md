@@ -25,6 +25,14 @@ description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카�
 | 공간계절단어 | `words/space-season-words.csv` | 장소의 분위기나 계절, 날씨를 실을 때 |
 | 몸짓단어 | `words/gesture-words.csv` | 표정, 걸음, 손짓, 안는 모습처럼 사람이 움직이는 장면을 그릴 때 |
 | 생활단어 | `words/daily-life-words.csv` | 식구, 편지, 낮잠처럼 날마다 곁에 있는 사람과 물건을 다룰 때 |
+| 움직임단어 | `words/verb-words.csv` | 가다듬다, 건네받다처럼 동작과 변화를 또렷하게 할 때 |
+| 꾸밈단어 | `words/adverb-words.csv` | 금세, 가까스로처럼 때와 정도를 꾸미는 말을 고를 때 |
+| 안내단어 | `words/notice-words.csv` | 공지, 예약, 신청, 답글처럼 정확히 알려야 하는 글에서 |
+| 차림단어 | `words/clothing-words.csv` | 옷, 소재, 꾸미개, 머리 모양을 다룰 때 |
+| 사람됨단어 | `words/character-words.csv` | 성격, 태도, 재주처럼 사람을 소개할 때 |
+| 시간단어 | `words/time-words.csv` | 하루의 때, 명절, 기념일, 지난날과 앞날을 다룰 때 |
+| 사물단어 | `words/object-words.csv` | 가구, 그릇, 문구, 집 안의 물건을 다룰 때 |
+| 자연단어 | `words/nature-words.csv` | 나무, 꽃, 동물, 하늘, 물을 그릴 때 |
 | 외래어 | `words/loanwords.csv` | 한국어 대응어와 뉘앙스가 다른 외래어를 고를 때 |
 
 열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
@@ -68,9 +76,46 @@ description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카�
    2. 그 낱말을 붙이려는 말이 "붙는 대상"과 같은 갈래인지 본다. 예: 선연하다는 눈으로 본 장면에 붙으니 냄새에는 쓰지 않는다.
    3. 장면이 "어긋나는 경우"에 들면 같은 묶음의 다른 낱말로 바꾸고, 모두 어긋나면 낱말 없이 행동과 사물로 쓴다.
    4. "어휘집파일"에 적힌 파일에서 그 낱말의 주의와 브랜드사용을 확인한다. "없음"이면 이 단계는 건너뛴다.
-3. 맞는 묶음이 없으면 장면에 맞는 종류의 파일만 읽는다. 주소는 `https://raw.githubusercontent.com/gsuu/korean-malmat/main/` 뒤에 `groups/similar-words.csv` 나 `words/<파일>` 을 붙인 것이다. 웹을 읽는 도구로 가져오거나, 저장소가 로컬에 있으면 그 파일을 읽는다. `words/` 폴더에 표에 없는 파일이 있으면 새 종류이니 함께 살핀다.
+3. 맞는 묶음이 없으면 장면에 맞는 종류를 표에서 두세 개 고르고, 그 파일만 읽는다. 명령을 쓸 수 있으면 아래 "짧게 읽기"로 읽는다. 주소는 `https://raw.githubusercontent.com/gsuu/korean-malmat/main/` 뒤에 `groups/similar-words.csv` 나 `words/<파일>` 을 붙인 것이다. 웹을 읽는 도구로 가져오거나, 저장소가 로컬에 있으면 그 파일을 읽는다. `words/` 폴더에 표에 없는 파일이 있으면 새 종류이니 함께 살핀다.
 4. 후보 낱말의 뉘앙스·깊은의미와 주의를 끝까지 읽는다. 단어 이름만 보고 쓰지 않는다.
 5. 파일을 읽지 못했으면 지어내지 말고, 어휘집을 확인하지 못했다고 한 줄로 알린 뒤 아래 "지킬 것"만 따라 쓴다.
+
+## 짧게 읽기
+
+파일이 커서 통째로 읽으면 부담이 된다. 명령을 쓸 수 있으면 짧은 목록을 먼저 보고, 고른 낱말의 줄만 온전히 읽는다. 명령을 쓸 수 없으면 필요한 파일 한두 개를 그대로 읽는다.
+
+묶음의 이름, 기준, 낱말만 보기:
+
+```bash
+B=https://raw.githubusercontent.com/gsuu/korean-malmat/main
+curl -fsS $B/groups/similar-words.csv | python3 -c '
+import csv,sys
+g={}
+for r in csv.DictReader(sys.stdin): g.setdefault((r["묶음"],r["갈리는 기준"]),[]).append(r["단어"])
+for (k,c),w in g.items(): print(k,c,", ".join(w),sep=" | ")'
+```
+
+한 종류의 낱말, 첫 뜻, 표시만 보기(파일 이름을 바꿔 쓴다):
+
+```bash
+B=https://raw.githubusercontent.com/gsuu/korean-malmat/main
+curl -fsS $B/words/emotion-words.csv | python3 -c '
+import csv,sys
+for r in csv.DictReader(sys.stdin):
+    n=r["주의"]
+    m=[t for t in ("낯선 말","오글거릴 수 있는 말") if t+"이라" in n] or [r["브랜드사용"]]
+    print(r["단어"],r["뉘앙스·깊은의미"].split(". ")[0]," ".join(m).replace("사용가능",""),sep=" | ")'
+```
+
+고른 낱말의 줄을 온전히 보기(묶음 파일은 묶음 이름으로 찾는다):
+
+```bash
+B=https://raw.githubusercontent.com/gsuu/korean-malmat/main
+curl -fsS $B/words/emotion-words.csv | grep -E '^(설레다|뭉클하다),'
+curl -fsS $B/groups/similar-words.csv | grep '^설렘,'
+```
+
+짧은 목록에는 뜻이 한 줄뿐이다. 목록만 보고 쓰지 않고, 쓰기로 한 낱말은 반드시 온전한 줄에서 비슷한 말과의 차이와 주의를 확인한다.
 
 ## 정하는 기준
 
