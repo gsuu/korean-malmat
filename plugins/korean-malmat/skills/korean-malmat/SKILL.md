@@ -1,5 +1,5 @@
 ---
-name: korean-words
+name: korean-malmat
 description: 한국어로 글을 쓰거나 고칠 때마다 항상 사용. 카피, 캡션, 카드뉴스, 매거진, 소개 글, 메일, 공지 등 모든 글에서 깃허브 korean-words 어휘집을 읽어 낱말을 뜻, 뉘앙스, 주의에 맞게 쓴다.
 ---
 
