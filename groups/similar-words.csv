@@ -4831,3 +4831,41 @@
 이어서 보고 듣기,"처음부터 끝까지 내리 보는가, 골라 묶어 이어 듣는가",플레이리스트,이어서 듣도록 골라 묶은 노래 목록. 순서까지 취향이 드러난다,"음악 앱, 카페 음악, 공유 목록","플레이리스트를 만들다, 플레이리스트 공유",한 곡만 가리킬 때는 쓰지 않는다,leisure-words.csv,https://kpopyangon.com/posts/track-order,2026-12-30
 몸을 쓰는 운동,"자세와 속근육을 바로잡는가, 집에서 하는가",필라테스,자세와 속근육을 바로잡는 데 힘을 두는 운동. 땀보다 정렬과 조절이 앞선다,"스튜디오 수업, 재활 운동","필라테스를 배우다, 필라테스 수업",격한 유산소 운동 전반에는 맞지 않는다,body-words.csv,https://brunch.co.kr/@tranquilroom/18,2026-12-30
 몸을 쓰는 운동,"자세와 속근육을 바로잡는가, 집에서 하는가",홈트,집에서 하는 운동. 장소가 이름이라 종목은 무엇이든 될 수 있다,"거실 운동, 영상 따라 하기","홈트 루틴, 홈트로 버티다",헬스장에서 하는 운동에는 쓰지 않는다,body-words.csv,https://good-ness.tistory.com/entry/%ED%99%88%ED%8A%B8-%EC%A7%91%EC%97%90%EC%84%9C-%ED%95%98%EB%8A%94-%EC%9A%B4%EB%8F%99-%EC%83%81%EC%84%B8-%EC%A0%95%EB%A6%AC%F0%9F%8F%A0,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",본연,타고난 그대로의 상태,"소재, 재료, 피부",소재 본연의 색,만들어 더한 것,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=434539&searchKeywordTo=3,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",고유,본래 지닌 저만의 것,"무늬, 목소리, 방식",나무 고유의 무늬,빌려 온 것,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=23205&searchKeywordTo=3,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",유일하다,오직 하나뿐이다,"무늬, 물건",세상에 유일한 무늬,근거 없이 뽐낼 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=256892&searchKeywordTo=3,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",순수,다른 것이 섞이지 않았다,"색, 물, 마음",순수한 흰색,성분의 근거가 없을 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=200621&searchKeywordTo=3,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",온전하다,덜어지지 않고 고스란하다,"쉼, 하루, 형태",온전한 휴식,솜씨가 뛰어남을 말할 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=461620&searchKeywordTo=3,2026-12-30
+본디 그대로,"타고난 상태인가, 저만 지닌 것인가, 하나뿐인가, 섞이지 않았나, 덜어지지 않았나",남다르다,보통과 유난히 다르다,"눈, 고집, 솜씨",남다른 눈,스스로 자랑할 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=62251&searchKeywordTo=3,2026-12-30
+덜고 다듬음,"덜어 냈나, 걸러 다듬었나, 덧붙은 것인가",덜어내다,남길 것을 알고 빼다,"장식, 말, 무게",장식을 덜어낸 의자,모두 없앨 때,refined-words.csv,,2026-12-30
+덜고 다듬음,"덜어 냈나, 걸러 다듬었나, 덧붙은 것인가",정제,걸러 다듬어 또렷하다,"문장, 선, 소재",정제된 선,날것의 맛이 좋을 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=480019&searchKeywordTo=3,2026-12-30
+덜고 다듬음,"덜어 냈나, 걸러 다듬었나, 덧붙은 것인가",군더더기,덧붙은 쓸데없는 것,"선, 말, 장식",군더더기 없는 선,풍성함이 좋을 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=41488&searchKeywordTo=3,2026-12-30
+느낌이 나타나게 하기,"안에 담았나, 저절로 생기게 하나, 슬며시 스며 나오나",담아내다,내용을 물건이나 글에 나타내다,"계절, 이야기",계절을 담아낸 향,뜻하지 않게 드러날 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=413524&searchKeywordTo=3,2026-12-30
+느낌이 나타나게 하기,"안에 담았나, 저절로 생기게 하나, 슬며시 스며 나오나",자아내다,느낌이 저절로 생기게 하다,"아늑함, 웃음, 눈물",웃음을 자아내다,사실을 알릴 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=474965&searchKeywordTo=3,2026-12-30
+느낌이 나타나게 하기,"안에 담았나, 저절로 생기게 하나, 슬며시 스며 나오나",배어나다,속에 있던 것이 슬며시 나오다,"손맛, 품격, 땀",손맛이 배어나다,한눈에 드러날 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=430582&searchKeywordTo=3,2026-12-30
+숨어 쉬는 곳,"몸을 숨기나, 벗어나 가나, 더없이 즐거운가",은신처,나만 아는 숨는 곳,"방, 카페, 다락",포근한 은신처,여럿이 모이는 곳,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=267342&searchKeywordTo=3,2026-12-30
+숨어 쉬는 곳,"몸을 숨기나, 벗어나 가나, 더없이 즐거운가",도피처,바쁜 데서 벗어나 가는 곳,"여행지, 숙소",주말의 도피처,날마다 머무는 곳,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=413089&searchKeywordTo=3,2026-12-30
+숨어 쉬는 곳,"몸을 숨기나, 벗어나 가나, 더없이 즐거운가",낙원,괴로움 없이 즐거운 곳,"숲, 섬, 정원",숲속의 낙원,작고 수수한 방,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=58759&searchKeywordTo=3,2026-12-30
+사는 자세,"마음가짐인가, 하는 요령인가, 마음먹고 치르나, 지키는 규칙인가, 믿음인가",태도,일을 대하는 마음가짐이 드러난 자세,"시간, 일, 물건",시간을 대하는 태도,기능과 순서를 설명할 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=496650&searchKeywordTo=3,2026-12-30
+사는 자세,"마음가짐인가, 하는 요령인가, 마음먹고 치르나, 지키는 규칙인가, 믿음인가",방식,그 사람다운 하는 법,"쉼, 일, 사랑",우리가 쉬는 방식,버튼과 사용법 안내,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=135866&searchKeywordTo=3,2026-12-30
+사는 자세,"마음가짐인가, 하는 요령인가, 마음먹고 치르나, 지키는 규칙인가, 믿음인가",의식,마음먹고 치르는 일,"차, 향, 잠들기 전",차 한 잔의 의식,저도 모르게 하는 버릇,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=260913&searchKeywordTo=3,2026-12-30
+사는 자세,"마음가짐인가, 하는 요령인가, 마음먹고 치르나, 지키는 규칙인가, 믿음인가",원칙,늘 지키는 기본 규칙,"제작, 재료",단 하나의 원칙,그때그때 바꿀 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=248776&searchKeywordTo=3,2026-12-30
+사는 자세,"마음가짐인가, 하는 요령인가, 마음먹고 치르나, 지키는 규칙인가, 믿음인가",신념,굳게 믿는 마음,"사람, 브랜드",오랜 신념,가벼운 상품을 권할 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=204161&searchKeywordTo=3,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",전통,이어져 내려온 방식,"술, 음식, 명절",전통을 잇다,한 사람의 버릇,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=481527&searchKeywordTo=3,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",유산,앞선 이가 물려준 것,"손기술, 건물",손끝의 유산,임신과 육아 글,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=465345&searchKeywordTo=3,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",헤리티지,브랜드가 이어 온 역사,"시계, 패션",브랜드의 헤리티지,갓 생긴 브랜드,loanwords.csv,,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",아카이브,모아 둔 지난 작업,"무늬, 옷, 사진",아카이브에서 꺼낸 무늬,재고 정리,loanwords.csv,,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",재해석,옛것을 지금의 말로 풀다,"한옥, 고전",고전의 재해석,옛 모습 그대로 되살릴 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=473740&searchKeywordTo=3,2026-12-30
+이어 온 것,"방식인가, 물려받은 것인가, 상표의 역사인가, 모아 둔 기록인가, 옛것을 새로 풀었나",세대,이어받는 사람들,"가족, 장인",세대를 잇는 손맛,집의 수를 셀 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=446464&searchKeywordTo=3,2026-12-30
+음악에서 온 말,"시작 전인가, 사이인가, 여러 부분 가운데 하나인가, 바치는 노래인가",서곡,큰일이 시작되기 전의 곡,"봄, 축제",축제의 서곡,뒤에 이어질 것이 없을 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=180817&searchKeywordTo=3,2026-12-30
+음악에서 온 말,"시작 전인가, 사이인가, 여러 부분 가운데 하나인가, 바치는 노래인가",간주곡,사이에 놓인 가벼운 곡,"환절기, 휴식",두 계절 사이의 간주곡,처음이나 끝,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=393126&searchKeywordTo=3,2026-12-30
+음악에서 온 말,"시작 전인가, 사이인가, 여러 부분 가운데 하나인가, 바치는 노래인가",악장,큰 이야기의 한 부분,"계절, 역사",겨울의 마지막 악장,한 번으로 끝나는 일,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=453226&searchKeywordTo=3,2026-12-30
+음악에서 온 말,"시작 전인가, 사이인가, 여러 부분 가운데 하나인가, 바치는 노래인가",찬가,기리는 노래,"여름, 도시",여름 찬가,차분한 물건,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=486508&searchKeywordTo=3,2026-12-30
+바치는 글,"바치나, 찬양하나, 노래한 시인가",헌사,누군가에게 바치는 글,"사람, 바다, 도시",바다에 보내는 헌사,받는 이가 없을 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=371841&searchKeywordTo=3,2026-12-30
+바치는 글,"바치나, 찬양하나, 노래한 시인가",예찬,좋다고 찬양하는 글,"겨울, 낮잠",낮잠 예찬,물건을 직접 팔 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=241891&searchKeywordTo=3,2026-12-30
+바치는 글,"바치나, 찬양하나, 노래한 시인가",서정시,마음을 노래한 시,"바다, 계절",겨울 바다의 서정시,사실을 알릴 때,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=180115&searchKeywordTo=3,2026-12-30
+지금다운 멋,"양식인가, 때인가, 유행을 타지 않나, 알아보게 하나",모던,군더더기 없이 지금다운 느낌,"거실, 선",모던한 선,옛 멋을 살릴 때,loanwords.csv,,2026-12-30
+지금다운 멋,"양식인가, 때인가, 유행을 타지 않나, 알아보게 하나",컨템포러리,지금 시대의 것,"공예, 브랜드",컨템포러리 공예,손님에게 쉽게 말할 때,loanwords.csv,,2026-12-30
+지금다운 멋,"양식인가, 때인가, 유행을 타지 않나, 알아보게 하나",동시대,함께 사는 때,"작가, 관객",동시대의 작가들,잠깐의 유행,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=91681&searchKeywordTo=3,2026-12-30
+지금다운 멋,"양식인가, 때인가, 유행을 타지 않나, 알아보게 하나",타임리스,유행을 타지 않는다,"외투, 의자",타임리스한 디자인,한 철 물건,loanwords.csv,,2026-12-30
+지금다운 멋,"양식인가, 때인가, 유행을 타지 않나, 알아보게 하나",아이코닉,한눈에 알아보게 한다,"실루엣, 의자",아이코닉한 실루엣,처음 나온 물건,loanwords.csv,,2026-12-30
