@@ -17,7 +17,7 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
   - `gesture-words.csv`(몸짓단어), `daily-life-words.csv`(생활단어)
   - `verb-words.csv`(움직임단어), `adverb-words.csv`(꾸밈단어), `notice-words.csv`(안내단어), `clothing-words.csv`(차림단어), `character-words.csv`(사람됨단어), `time-words.csv`(시간단어), `object-words.csv`(사물단어), `nature-words.csv`(자연단어)
   - `people-words.csv`(사람단어), `body-words.csv`(몸단어), `place-words.csv`(장소단어), `work-study-words.csv`(일배움단어), `thought-words.csv`(생각말단어), `state-words.csv`(상태단어), `leisure-words.csv`(여행놀이단어)
-  - `praise-words.csv`(칭찬축하단어), `beauty-words.csv`(뷰티단어), `childcare-words.csv`(육아단어), `pet-words.csv`(반려동물단어), `finance-words.csv`(금융단어), `wedding-words.csv`(웨딩단어), `app-words.csv`(앱단어)
+  - `praise-words.csv`(칭찬축하단어), `beauty-words.csv`(뷰티단어), `childcare-words.csv`(육아단어), `pet-words.csv`(반려동물단어), `finance-words.csv`(금융단어), `wedding-words.csv`(웨딩단어), `app-words.csv`(앱단어), `photo-words.csv`(촬영단어)
   - `linking-phrases.csv`(연결문구): 낱말이 아니라 문장과 문장을 잇고 말끝을 넘기는 표현. 다른 글에서 쓰임을 배우고 예문은 새로 썼다.
 - `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말을 묶음별로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. `words/` 의 낱말이 바탕이고, 기준이 되는 고요, 적막, 여운만 더했다.
 - `plugins/korean-malmat/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
@@ -25,9 +25,11 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
 - `plugins/korean-malmat/skills/korean-malmat/references/industry.md`: 산업마다 먼저 읽을 파일과, 화장품·식품·병원·금융 광고에서 조심할 표현을 출처와 함께 적은 참고 자료. 패션, 식음료, 숙박, 리빙, 교육처럼 이미 있는 종류에 들어가는 산업의 낱말은 그 파일에 더했다.
 - `.claude-plugin/marketplace.json`: 이 저장소를 Claude Code 플러그인 마켓플레이스로 등록하는 파일.
 
-열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일.
+열: 단어, 종류, 뉘앙스·깊은의미, 사용패턴, 유래, 주의, 유행단계, 브랜드사용, 감도, 출처, 출처URL, 수집일, 세대감.
 
-출처가 표준국어대사전인 낱말은 국립국어원이 공개한 2019년 자료에서 뜻을 확인하고 다시 풀어 썼다. 비슷한 말과의 차이, 주의, 사용패턴의 "맞는 글"은 수집한 사람의 판단이다.
+세대감 열은 낱말이 얼마나 오래된 말로 들리는지를 "예스러운 말", "두루 쓰는 말", "요즘 말"로 나눈 것이다. 읽는 사람과 브랜드의 나이에 맞춰 고른다.
+
+출처가 표준국어대사전인 낱말은 국립국어원이 공개한 2019년 자료에서 뜻을 확인하고 다시 풀어 썼다. 출처가 "요즘 쓰임"인 낱말(셀카, 리뷰, 호캉스 등)은 그 사전에 없는 요즘 말이라 실제 쓰임에 따라 뜻을 적었다. 비슷한 말과의 차이, 주의, 사용패턴의 "맞는 글"은 수집한 사람의 판단이다.
 
 ## Claude 스킬로 쓰기
 
