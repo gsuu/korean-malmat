@@ -19,6 +19,7 @@
 | 결혼, 선물, 꽃 | `wedding-words.csv`, `praise-words.csv` | `emotion-words.csv`, `time-words.csv` |
 | 공연, 전시, 책 | `leisure-words.csv` | `refined-words.csv`, `sound-words.csv` |
 | 앱, 온라인 서비스 | `app-words.csv` | `notice-words.csv`, `linking-phrases.csv` |
+| 사진, 영상, 촬영 스튜디오 | `photo-words.csv` | `color-light-words.csv`, `gesture-words.csv`, `notice-words.csv` |
 | 가게, 쇼핑, 제작 | `work-study-words.csv` | `notice-words.csv`, `object-words.csv` |
 | 집, 자동차, 이동 | `place-words.csv` | `state-words.csv`, `verb-words.csv` |
 

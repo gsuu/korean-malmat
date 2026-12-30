@@ -367,3 +367,22 @@
 새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",출시,상품이 시장에 나온다. 알리는 글의 말이다,"제품, 서비스",이번 달 출시,작가의 작품과 전시,work-study-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=336926&searchKeywordTo=3,2026-12-30
 새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",선보이다,처음으로 보여 준다. 부드럽다,"새 옷, 메뉴, 작품",새 메뉴를 선보이다,한 글에서 여러 번 되풀이,work-study-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=180485&searchKeywordTo=3,2026-12-30
 새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",개막,공연이나 행사의 막을 연다,"공연, 축제, 대회",개막을 알리다,물건을 파는 일,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=9359&searchKeywordTo=3,2026-12-30
+찍은 사진 손보기,"한 장을 고치는가 여러 장을 엮는가, 없던 것을 붙이는가",보정,"모자란 곳을 채워 바로잡는다. 밝기, 색, 피부를 다듬는 일에 두루 쓴다","사진 한 장, 색, 피부",보정을 거치다,여러 영상을 이어 붙이는 일,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=144029&searchKeywordTo=3,2026-12-30
+찍은 사진 손보기,"한 장을 고치는가 여러 장을 엮는가, 없던 것을 붙이는가",리터치,손보아 고친다. 보정과 같은 일을 이르는 업계의 말이다,"피부, 머리카락, 작은 흠",피부 리터치,보정이라고 이미 쓴 글,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=107894&searchKeywordTo=3,2026-12-30
+찍은 사진 손보기,"한 장을 고치는가 여러 장을 엮는가, 없던 것을 붙이는가",수정,바로잡아 고친다. 받은 사진을 다시 고쳐 달라고 할 때 쓴다,"요청, 횟수, 문구",수정을 요청하다,처음 하는 보정,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=200794&searchKeywordTo=3,2026-12-30
+찍은 사진 손보기,"한 장을 고치는가 여러 장을 엮는가, 없던 것을 붙이는가",편집,골라 엮어 하나로 만든다,"영상, 책, 여러 장의 사진",영상을 편집하다,사진 한 장의 색을 고치는 일,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=499790&searchKeywordTo=3,2026-12-30
+찍은 사진 손보기,"한 장을 고치는가 여러 장을 엮는가, 없던 것을 붙이는가",합성,따로 찍은 것을 한 장으로 붙인다,"배경, 여러 장의 사진",배경을 합성하다,밝기와 색만 고친 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=503554&searchKeywordTo=3,2026-12-30
+사진 찍는 사람,"일로 찍는가 작품으로 찍는가, 누가 부르는 말인가",사진사,사진 찍는 일을 하는 사람. 동네 사진관에 가깝다,"사진관, 증명사진",동네 사진사,전시를 여는 작가 소개,people-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=173022&searchKeywordTo=3,2026-12-30
+사진 찍는 사람,"일로 찍는가 작품으로 찍는가, 누가 부르는 말인가",사진가,사진에 대한 지식과 솜씨를 갖춘 사람. 담백하다,"경력, 작업",사진가로 산 스무 해,가게 안내의 호칭,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=168085&searchKeywordTo=3,2026-12-30
+사진 찍는 사람,"일로 찍는가 작품으로 찍는가, 누가 부르는 말인가",사진작가,사진을 예술로 삼아 찍는 사람,"전시, 작품, 화보",사진작가의 눈,증명사진을 찍는 가게 안내,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=164529&searchKeywordTo=3,2026-12-30
+사진 찍는 사람,"일로 찍는가 작품으로 찍는가, 누가 부르는 말인가",작가,작품을 만드는 사람. 촬영 서비스에서는 찍는 사람을 부르는 말로 쓴다,"작가 소개, 예약",작가님을 고르다,글 쓰는 작가와 섞이는 글,people-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=475354&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",증명사진,증명서에 붙이는 작은 얼굴 사진,"이력서, 학생증",증명사진을 찍다,분위기를 담는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=483290&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",프로필,사람을 소개하는 데 쓰는 사진,"배우, 회사 소개, 이력서",프로필 촬영,여럿이 함께 찍는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=357000&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",스냅,꾸미지 않은 움직임을 재빨리 찍은 사진,"데이트, 여행, 본식",스냅 사진,자세를 잡고 찍는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=448722&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",기념사진,어떤 날을 간직하려고 찍는 사진,"졸업, 돌, 여행",기념사진을 남기다,날마다 찍는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=403129&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",가족사진,식구가 함께 찍은 사진,"명절, 부모님 생신",해마다 찍는 가족사진,혼자 찍는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=3437&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",독사진,혼자 찍은 사진,"아이, 주인공",독사진 한 장,여럿이 찍는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=86891&searchKeywordTo=3,2026-12-30
+사진의 갈래,"누구를 찍는가, 무엇에 쓰는가",화보,잡지처럼 공들여 찍어 엮은 사진,"의상, 콘셉트, 모델",화보 촬영,서류에 붙이는 사진,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=376146&searchKeywordTo=3,2026-12-30
+보이는 거리,"한눈에 다 보이는가, 가까운가 먼가",전경,한눈에 들어오는 전체의 경치,"마을, 건물, 바다",전경을 담다,한 사람의 얼굴,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=280023&searchKeywordTo=3,2026-12-30
+보이는 거리,"한눈에 다 보이는가, 가까운가 먼가",근경,가까이 보이는 경치,"앞쪽의 꽃, 나뭇가지",근경에 꽃을 두다,손님에게 쉬운 말이 필요한 글,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=45413&searchKeywordTo=3,2026-12-30
+보이는 거리,"한눈에 다 보이는가, 가까운가 먼가",원경,멀리 보이는 경치,"먼 산, 수평선",원경의 산,손님에게 쉬운 말이 필요한 글,photo-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=466241&searchKeywordTo=3,2026-12-30
