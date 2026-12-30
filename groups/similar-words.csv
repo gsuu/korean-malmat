@@ -453,6 +453,7 @@
 따뜻함,"온도인가, 감싸임인가, 식었나, 센가",온기,따뜻한 기운이 남아 전해지는 것. 온도보다 닿은 느낌이다,"손, 방, 사람의 자리","온기가 남다, 온기를 나누다",뜨겁게 달아오른 열,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=240964&searchKeywordTo=3,2026-12-30
 따뜻함,"온도인가, 감싸임인가, 식었나, 센가",훈훈하다,견디기 좋을 만큼 따뜻하다. 공간 전체에 차오른다,"방, 날씨, 분위기","훈훈한 방, 훈훈한 소식",손끝에 닿는 작은 온기,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=508637&searchKeywordTo=3,2026-12-30
 따뜻함,"온도인가, 감싸임인가, 식었나, 센가",따사롭다,따뜻한 기운이 조금 있다. 햇볕에 가장 잘 맞는다,"햇볕, 봄날, 창가","따사로운 햇살, 따사롭게 비추다",국물처럼 뜨거운 것,texture-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=134947,2026-12-30
+따뜻함,"온도인가, 감싸임인가, 식었나, 센가",뜨끈하다,꽤 덥게 한 번에 와 닿는다,"국물, 방바닥",뜨끈한 국물,은근한 온기,texture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=421939&searchKeywordTo=3,2026-12-30
 쉼,"마음인가, 시간인가, 몸인가, 짐을 벗었나",휴식,하던 일을 멈추고 쉼. 쉼보다 담담하고 정보 글에 맞는다,"일, 훈련, 여행","휴식을 취하다, 휴식 시간",마음이 놓이는 깊은 안식,body-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=477520,2026-12-30
 쉼,"마음인가, 시간인가, 몸인가, 짐을 벗었나",안식,편히 쉼. 쉼 가운데 가장 깊고 오래간다,"고향, 집, 노년","안식을 누리다, 안식을 찾다",잠깐 멈추는 짧은 쉼,emotion-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=216235,2026-12-30
 쉼,"마음인가, 시간인가, 몸인가, 짐을 벗었나",한잠,잠시 자는 잠. 몸으로 쉬는 쪽이다,"낮, 새벽, 피곤한 몸","한잠 자다, 한잠도 못 자다",깨어서 보내는 느긋한 시간,body-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=314276,2026-12-30
@@ -1876,6 +1877,7 @@
 국물의 농도,"묻어나나, 짙은가, 우러난 깊이인가, 기름이 넉넉한가",육수,고기를 삶아 낸 바탕 물,"국, 냉면, 찌개",육수를 우리다,그릇에 담아 떠먹는 국물,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=468357&searchKeywordTo=3,2026-12-30
 국물의 농도,"묻어나나, 짙은가, 우러난 깊이인가, 기름이 넉넉한가",육즙,고기 속에서 씹을 때 터지는 즙,"스테이크, 만두, 수육",육즙이 진하다,그릇에 담긴 국물,food-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=246100,2026-12-30
 국물의 농도,"묻어나나, 짙은가, 우러난 깊이인가, 기름이 넉넉한가",개운하다,먹고 난 몸까지 산뜻하고 시원함,"국물, 입가심, 기분",개운한 동치미,군맛 없는 깔끔함만,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=389527&searchKeywordTo=3,2026-12-30
+국물의 농도,"묻어나나, 짙은가, 우러난 깊이인가, 기름이 넉넉한가",사골,진한 국물을 내는 소의 다리뼈다,"소뼈, 국물",사골을 고다,고기만으로 낸 국물,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=168492&searchKeywordTo=3,2026-12-30
 씹는 맛,"붙어 늘어나나, 튕기나, 물기 있게 깨지나, 마르게 부서지나",차지다,끈기가 응집해 묵직하게 붙는 식감,"밥, 떡, 반죽",인절미가 차지다,튕기는 탄력,food-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=24239,2026-12-30
 씹는 맛,"붙어 늘어나나, 튕기나, 물기 있게 깨지나, 마르게 부서지나",쫀득하다,눌리고 늘어나며 오래 머무는 밀도,"쿠키, 떡, 마시멜로",쫀득한 마시멜로 속 깊은 달콤함,면의 탄력,food-words.csv,https://mondcookie.com/,2026-12-30
 씹는 맛,"붙어 늘어나나, 튕기나, 물기 있게 깨지나, 마르게 부서지나",쫄깃쫄깃,차지고 질긴 듯 튕기는 씹힘,"면, 고기, 떡",쫄깃쫄깃한 면,부드럽게 끊어지는 고기,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=314182&searchKeywordTo=3,2026-12-30
@@ -1957,6 +1959,7 @@
 국과 찌개,"국물이 많나, 바특하게 끓이나, 오래 우렸나, 솥에서 온 물인가",죽,곡식을 물에 푹 끓인 부드러운 음식,"아침, 환자, 속풀이",죽을 쑤다,밥알이 살아 있는 밥,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=299830&searchKeywordTo=3,2026-12-30
 국과 찌개,"국물이 많나, 바특하게 끓이나, 오래 우렸나, 솥에서 온 물인가",숭늉,밥 지은 솥에 물을 부어 데운 물,"밥 뒤, 누룽지",구수한 숭늉,찻잎을 우린 차,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=196664&searchKeywordTo=3,2026-12-30
 국과 찌개,"국물이 많나, 바특하게 끓이나, 오래 우렸나, 솥에서 온 물인가",누룽지,솥 바닥에 눌어붙은 바삭한 밥,"숭늉, 간식, 솥밥",누룽지를 긁다,물로 만든 숭늉,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=70723&searchKeywordTo=3,2026-12-30
+국과 찌개,"국물이 많나, 바특하게 끓이나, 오래 우렸나, 솥에서 온 물인가",곰탕,뼈나 고기를 오래 고아 진하다,"소뼈, 고기",곰탕 한 그릇,금방 끓여 낸 맑은 국,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=28266&searchKeywordTo=3,2026-12-30
 떡과 국수,"반달로 빚나, 새해에 먹나, 차게 먹나, 피에 소를 넣나",떡,곡식 가루를 찌거나 삶아 빚은 음식,"명절, 잔치, 나눔",떡을 돌리다,케이크 한 조각,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=97292&searchKeywordTo=3,2026-12-30
 떡과 국수,"반달로 빚나, 새해에 먹나, 차게 먹나, 피에 소를 넣나",송편,반달로 빚어 찐 추석의 떡,"추석, 솔잎, 가족",송편을 빚다,새해의 떡국,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=194816&searchKeywordTo=3,2026-12-30
 떡과 국수,"반달로 빚나, 새해에 먹나, 차게 먹나, 피에 소를 넣나",떡국,가래떡을 썰어 맑은장국에 끓인 새해 음식,"설날, 첫 끼",떡국 한 그릇,추석의 송편,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=416744&searchKeywordTo=3,2026-12-30
@@ -2069,6 +2072,7 @@
 바르고 씻기,"고루 묻히나, 겹쳐 바르나, 물로 헹궈 내나, 빈틈없이 붙나, 안으로 거두나",클렌징,화장과 때를 씻어 내는 일,"밤, 오일, 화장 지우기",클렌징 오일,아침에 얼굴만 씻는 일,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=497638&searchKeywordTo=3,2026-12-30
 바르고 씻기,"고루 묻히나, 겹쳐 바르나, 물로 헹궈 내나, 빈틈없이 붙나, 안으로 거두나",밀착,빈틈없이 단단히 붙음,"파운데이션, 마스크, 옷",피부에 밀착되다,겉에 묻히는 바르기,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=129693&searchKeywordTo=3,2026-12-30
 바르고 씻기,"고루 묻히나, 겹쳐 바르나, 물로 헹궈 내나, 빈틈없이 붙나, 안으로 거두나",흡수,빨아들여 안으로 거두는 일,"크림, 수분, 영양",빠르게 흡수되다,겉에 붙어 있는 상태,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=508847&searchKeywordTo=3,2026-12-30
+바르고 씻기,"고루 묻히나, 겹쳐 바르나, 물로 헹궈 내나, 빈틈없이 붙나, 안으로 거두나",세수,날마다 얼굴을 씻는 일이다,"얼굴, 아침",세수를 하다,제품 사용법을 정확히 적을 때,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=447447&searchKeywordTo=3,2026-12-30
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",잡티,자잘한 티나 흠,"얼굴, 볼, 거울",잡티를 가리다,큰 흉터,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=279553&searchKeywordTo=3,2026-12-30
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",각질,살갗 겉에 생기는 죽은 세포의 층,"입술, 팔꿈치, 겨울",각질을 정돈하다,털이 나는 구멍,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=390619&searchKeywordTo=3,2026-12-30
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",모공,털이 나는 작은 구멍,"코, 볼, 여름",모공 관리,죽은 세포의 층,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=117944&searchKeywordTo=3,2026-12-30
@@ -2077,11 +2081,13 @@
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",번들거리다,겉이 미끄럽고 윤이 지나치게 남,"이마, 코, 여름",번들거리는 이마,은은한 윤,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=139034&searchKeywordTo=3,2026-12-30
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",민감하다,자극에 빠르게 반응하고 쉽게 영향받음,"피부, 마음, 계절",민감한 피부,둔하게 반응하는 경우,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=128817&searchKeywordTo=3,2026-12-30
 살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",자극,몸과 마음에 반응을 일으키는 일,"피부, 향, 말",자극이 적다,반응하는 성질 자체,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=473352&searchKeywordTo=3,2026-12-30
+살갗의 고민,"자잘한 흠인가, 죽은 세포인가, 작은 구멍인가, 잔줄인가, 갈라지나",땅기다,살갗이 팽팽하게 조여드는 불편이다,"볼, 얼굴, 종아리",볼이 땅기다,입맛이 돌 때(당기다),beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=416741&searchKeywordTo=3,2026-12-30
 수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",수분,재어 말하는 물기,"피부, 크림, 여름",수분을 채우다,느낌으로 말하는 촉촉함,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=193890&searchKeywordTo=3,2026-12-30
 수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",윤,반질반질하고 매끄러운 기운,"머리카락, 피부, 가구",윤이 나다,지나치게 번들거리는 경우,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=260855&searchKeywordTo=3,2026-12-30
 수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",로션,수분을 주는 묽은 화장품,"얼굴, 몸, 아침",로션을 바르다,되직한 크림,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=102526&searchKeywordTo=3,2026-12-30
 수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",크림,살갗에 바르는 되직한 화장품,"밤, 건조한 피부, 손",크림을 덧바르다,묽은 로션,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=492957&searchKeywordTo=3,2026-12-30
 수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",선크림,햇볕에 타지 않게 바르는 크림,"여름, 외출, 얼굴",선크림을 바르다,밤에 바르는 크림,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=515538&searchKeywordTo=3,2026-12-30
+수분과 윤,"재는 물기인가, 매끄러운 기운인가, 묽은가, 되직한가, 볕을 막나",보습,물기를 더하고 지키는 일이다,"피부, 크림",보습 크림,물기의 양을 잴 때,beauty-words.csv,,2026-12-30
 돌보는 화장품,"두루 이름인가, 가꾸는 일인가, 지키는 일인가, 희고 맑게 하나, 이루는 하나하나인가",화장품,화장하는 데 쓰는 물건을 두루 이름,"파우치, 가게, 선물",화장품을 고르다,한 가지 크림만,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=380421&searchKeywordTo=3,2026-12-30
 돌보는 화장품,"두루 이름인가, 가꾸는 일인가, 지키는 일인가, 희고 맑게 하나, 이루는 하나하나인가",스킨케어,살갗을 가꾸고 돌보는 일,"밤, 루틴, 거울",스킨케어 순서,색을 입히는 화장,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=203338&searchKeywordTo=3,2026-12-30
 돌보는 화장품,"두루 이름인가, 가꾸는 일인가, 지키는 일인가, 희고 맑게 하나, 이루는 하나하나인가",관리,보살펴 좋은 상태로 지키는 일,"피부, 머리, 몸",피부 관리,한 번 바르는 일,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=398061&searchKeywordTo=3,2026-12-30
@@ -2357,6 +2363,7 @@
 둥지와 깃,"알을 품는가, 사람이 머무는 집으로 넓어지는가, 낱낱이 가벼운가",둥지,새가 알을 낳고 새끼를 품는 작은 자리,"처마 밑, 나뭇가지, 새집",둥지를 틀다,신혼의 둥지처럼 닳은 비유,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=414741&searchKeywordTo=3,2026-12-30
 둥지와 깃,"알을 품는가, 사람이 머무는 집으로 넓어지는가, 낱낱이 가벼운가",보금자리,새의 둥지에서 넓어져 포근히 지내는 집을 이른다,"새집, 이사, 신혼",새 보금자리,부동산 광고의 닳은 말,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=436952&searchKeywordTo=3,2026-12-30
 둥지와 깃,"알을 품는가, 사람이 머무는 집으로 넓어지는가, 낱낱이 가벼운가",깃털,새 몸을 덮은 털로 날개보다 가볍고 낱낱이다,"침구, 의류, 떨어진 깃",깃털처럼 가볍다,어떤 동물 털인지 밝히지 않은 제품 글,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=52937&searchKeywordTo=3,2026-12-30
+둥지와 깃,"알을 품는가, 사람이 머무는 집으로 넓어지는가, 낱낱이 가벼운가",솜,섬유를 뭉친 부드러운 덩이다,"이불, 겨울옷",솜을 넣은 이불,새의 털로 채운 것,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=449631&searchKeywordTo=3,2026-12-30
 해와 하늘,"가깝게 부르는가, 고요히 그리워지는가, 올려다보는 넓이인가",해,태양을 일상에서 가깝게 이르는 말,"아침 창가, 하루, 계절","해가 들다, 해가 길다",한 해와 헷갈리는 문장,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=365162&searchKeywordTo=3,2026-12-30
 해와 하늘,"가깝게 부르는가, 고요히 그리워지는가, 올려다보는 넓이인가",달,밤하늘에 떠 고요와 그리움을 부르는 것,"명절 밤, 지붕 위","달이 뜨다, 달을 보다",한 달과 헷갈리는 문장,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=413863&searchKeywordTo=3,2026-12-30
 해와 하늘,"가깝게 부르는가, 고요히 그리워지는가, 올려다보는 넓이인가",하늘,땅 위로 펼쳐져 올려다보게 되는 넓은 공간,"풍경, 높은 구름, 에세이","높은 하늘, 하늘을 보다",하늘나라로 이어지는 추모 글,nature-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=503497&searchKeywordTo=3,2026-12-30
@@ -2732,6 +2739,7 @@
 구르고 돌기,"앞으로 구르는가, 제자리에서 맴도는가, 이리저리 누비는가",누비다,이리저리 활기 있게 다니는 일,"골목, 시장, 들판","골목을 누비다, 이불을 누비다",제자리에서 맴도는 장면,verb-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=406704&searchKeywordTo=3,2026-12-30
 구르고 돌기,"앞으로 구르는가, 제자리에서 맴도는가, 이리저리 누비는가",빙글빙글,미끄럽게 자꾸 도는 가볍고 즐거운 모양,"팽이, 아이, 치마",치마를 빙글빙글 돌리다,무겁게 구르는 돌,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=438395&searchKeywordTo=3,2026-12-30
 구르고 돌기,"앞으로 구르는가, 제자리에서 맴도는가, 이리저리 누비는가",뒹굴다,누워 이리저리 구르며 이불까지 엉키는 일,"이불, 풀밭, 아이",이불 위를 뒹굴다,단정히 누워 쉬는 장면,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=414534&searchKeywordTo=3,2026-12-30
+구르고 돌기,"앞으로 구르는가, 제자리에서 맴도는가, 이리저리 누비는가",뒤척이다,누운 몸을 잠들지 못해 뒤집는다,"몸, 밤",밤새 뒤척이다,느긋하게 노는 장면,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=417134&searchKeywordTo=3,2026-12-30
 기르고 익히기,"보살펴 자라게 하는가, 손에 길들이는가, 기다려 익히는가, 배워 몸에 붙이는가",기르다,보살펴 자라게 하거나 습관·힘을 쌓는 일,"화초, 눈, 습관","화초를 기르다, 눈을 기르다",손에 맞게 길들이는 가죽,verb-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=406741&searchKeywordTo=3,2026-12-30
 기르고 익히기,"보살펴 자라게 하는가, 손에 길들이는가, 기다려 익히는가, 배워 몸에 붙이는가",길들이다,오래 써서 손에 맞게 하거나 따르게 하는 일,"가죽, 새 신, 짐승","가죽을 길들이다, 새 신을 길들이다",사람을 부린다는 뜻으로 들릴 때,verb-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=51906&searchKeywordTo=3,2026-12-30
 기르고 익히기,"보살펴 자라게 하는가, 손에 길들이는가, 기다려 익히는가, 배워 몸에 붙이는가",담그다,액체에 넣거나 김치·술을 만들어 기다려 익히는 일,"김치, 술, 발","발을 담그다, 김치를 담그다",바로 먹는 음식,verb-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=77080&searchKeywordTo=3,2026-12-30
@@ -3400,6 +3408,7 @@
 담아 두는 곳,"배가 부른 질그릇인가, 엮어 만든가, 네모난 상자인가, 격이 있는가, 끼웠다 빼는가, 얹어 두는가",선반,물건을 얹도록 벽에 단 판,"선반 위 책, 부엌",선반에 올리다,끼웠다 빼는 서랍,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=184636&searchKeywordTo=3,2026-12-30
 담아 두는 곳,"배가 부른 질그릇인가, 엮어 만든가, 네모난 상자인가, 격이 있는가, 끼웠다 빼는가, 얹어 두는가",신발장,"신발을 넣어 두는 장, 식구의 수가 보이는 곳이다","신발장 앞, 현관",신발장 앞,옷을 거는 옷걸이,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=208325&searchKeywordTo=3,2026-12-30
 담아 두는 곳,"배가 부른 질그릇인가, 엮어 만든가, 네모난 상자인가, 격이 있는가, 끼웠다 빼는가, 얹어 두는가",옷걸이,옷을 거는 물건,"옷걸이에 걸기, 옷장",옷걸이에 걸다,신발을 넣어 두는 장,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=462209&searchKeywordTo=3,2026-12-30
+담아 두는 곳,"배가 부른 질그릇인가, 엮어 만든가, 네모난 상자인가, 격이 있는가, 끼웠다 빼는가, 얹어 두는가",수납,넣어 두는 일과 그럴 곳을 이른다,"공간, 가구",수납 공간,돈을 받는 창구의 수납,daily-life-words.csv,,2026-12-30
 전통 재료,"껍데기 조각인가, 닥나무 종이인가, 흙을 구운 그릇인가, 겉에 바르는가, 가공하지 않은 나무인가",자개,"금조개 껍데기를 얇게 썬 조각, 쉬운 말이다","자개 장식, 함","자개 무늬, 자개 소반",나전이라는 어려운 말의 경우,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=269111&searchKeywordTo=3,2026-12-30
 전통 재료,"껍데기 조각인가, 닥나무 종이인가, 흙을 구운 그릇인가, 겉에 바르는가, 가공하지 않은 나무인가",한지,"닥나무 껍질로 만든 우리 종이, 질기고 빛이 스민다","한지 창, 글씨","한지 등, 한지 창",일반 종이 전체,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=365052&searchKeywordTo=3,2026-12-30
 전통 재료,"껍데기 조각인가, 닥나무 종이인가, 흙을 구운 그릇인가, 겉에 바르는가, 가공하지 않은 나무인가",도자기,흙을 빚어 높은 열에 구운 그릇,"도자기 찻잔, 공방",도자기 잔,겉에 바르는 유약,object-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=416060&searchKeywordTo=3,2026-12-30
@@ -3819,6 +3828,7 @@
 늙은 뒤 대비,"사고에 대비하는 제도인가, 내는 돈인가, 받는 돈인가, 물러나 쉬는가",연금,해마다 또는 달마다 받는 돈이다. 받는 때와 조건이 붙어야 한다,"받는 연금, 연금 안내","연금을 받다, 연금을 준비하다",받는 때와 조건을 적지 않은 노후 글,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=459507&searchKeywordTo=3,2026-12-30
 늙은 뒤 대비,"사고에 대비하는 제도인가, 내는 돈인가, 받는 돈인가, 물러나 쉬는가",노후,늙은 뒤의 때다. 불안을 부추기기보다 바라는 하루를 그리는 글에 쓴다,"준비하는 노후, 노후의 하루","노후를 준비하다, 노후를 보내다",불안만 부추기는 보험 글,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=68746&searchKeywordTo=3,2026-12-30
 늙은 뒤 대비,"사고에 대비하는 제도인가, 내는 돈인가, 받는 돈인가, 물러나 쉬는가",은퇴,맡은 일에서 물러나 쉬는 일이다. 끝이 아니라 다음을 그리는 글에 쓴다,"은퇴 뒤의 삶, 은퇴한 사람","은퇴하다, 은퇴를 준비하다",끝난 것처럼만 말하는 연금 글,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=467962&searchKeywordTo=3,2026-12-30
+늙은 뒤 대비,"사고에 대비하는 제도인가, 내는 돈인가, 받는 돈인가, 물러나 쉬는가",퇴임,맡은 직책을 떠난다,"교장, 대표, 임기",정년 퇴임을 맞다,회사원이 일을 그만둘 때,work-study-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=496260&searchKeywordTo=3,2026-12-30
 나라에 내는 돈,"내는 돈인가, 도로 돌려받는가, 셈에서 빼는가",세금,나라에 내는 돈이다. 줄어든다는 말은 조건과 한도를 함께 적어야 한다,"줄이는 세금, 내는 세금","세금을 내다, 세금을 줄이다",조건과 한도 없이 세금이 줄어든다고 하는 정보 글,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=447560&searchKeywordTo=3,2026-12-30
 나라에 내는 돈,"내는 돈인가, 도로 돌려받는가, 셈에서 빼는가",환급,도로 돌려주는 일이다. 받을 수 있는 조건이 붙어야 한다,"세금 환급, 환급 안내","환급을 받다, 환급하다",조건을 적지 않은 안내. 낸 돈을 돌려주는 환불과 섞는 문장,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=377628&searchKeywordTo=3,2026-12-30
 나라에 내는 돈,"내는 돈인가, 도로 돌려받는가, 셈에서 빼는가",공제,받을 돈이나 셈에서 얼마를 빼는 일이다. 한도가 함께 가야 한다,"소득 공제, 공제 한도","공제를 받다, 공제하다",한도를 적지 않은 정보 글,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=398589&searchKeywordTo=3,2026-12-30
