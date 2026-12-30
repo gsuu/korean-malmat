@@ -18,8 +18,9 @@ A vocabulary skill for Korean writing. It weighs meaning, nuance, and near-synon
   - `verb-words.csv`(움직임단어), `adverb-words.csv`(꾸밈단어), `notice-words.csv`(안내단어), `clothing-words.csv`(차림단어), `character-words.csv`(사람됨단어), `time-words.csv`(시간단어), `object-words.csv`(사물단어), `nature-words.csv`(자연단어)
   - `people-words.csv`(사람단어), `body-words.csv`(몸단어), `place-words.csv`(장소단어), `work-study-words.csv`(일배움단어), `thought-words.csv`(생각말단어), `state-words.csv`(상태단어), `leisure-words.csv`(여행놀이단어)
   - `praise-words.csv`(칭찬축하단어), `beauty-words.csv`(뷰티단어), `childcare-words.csv`(육아단어), `pet-words.csv`(반려동물단어), `finance-words.csv`(금융단어), `wedding-words.csv`(웨딩단어), `app-words.csv`(앱단어), `photo-words.csv`(촬영단어)
+  - `brand-phrases.csv`(브랜드문구): 브랜드 배너와 기획전 제목에서 배운 틀(~을 대하는 태도, 가장 사적인 ~). 어느 문구에서 배웠는지 유래 열에 적고 예문은 새로 썼다.
   - `linking-phrases.csv`(연결문구): 낱말이 아니라 문장과 문장을 잇고 말끝을 넘기는 표현. 다른 글에서 쓰임을 배우고 예문은 새로 썼다.
-- `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말을 묶음별로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. 920묶음, 4,822줄이고 `words/` 의 낱말이 거의 모두 들어 있다. 어휘집파일 열이 "없음"인 줄은 견주려고 묶음에만 둔 낱말이다(데치다, 졸이다, 애처롭다).
+- `groups/similar-words.csv`: 비슷한 말 묶음. 뜻이 가까운 낱말을 묶음별로 모아 갈리는 기준, 붙는 대상, 짝이 되는 말, 어긋나는 경우를 견준다. 929묶음, 4,870줄이고 `words/` 의 낱말이 거의 모두 들어 있다. 어휘집파일 열이 "없음"인 줄은 견주려고 묶음에만 둔 낱말이다(데치다, 졸이다, 애처롭다).
 - `plugins/korean-malmat/`: Claude가 글을 쓸 때 이 어휘집을 읽게 하는 스킬을 담은 플러그인.
 - `plugins/korean-malmat/skills/korean-malmat/references/culture.md`: 높임, 부르는 말, 명절과 경조사 인사에 대해 출처를 확인한 참고 자료.
 - `plugins/korean-malmat/skills/korean-malmat/references/industry.md`: 산업마다 먼저 읽을 파일과, 화장품·식품·병원·금융 광고에서 조심할 표현을 출처와 함께 적은 참고 자료. 패션, 식음료, 숙박, 리빙, 교육처럼 이미 있는 종류에 들어가는 산업의 낱말은 그 파일에 더했다.
