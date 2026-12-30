@@ -325,3 +325,45 @@
 뜻이 흐린 말,"입말인가 글말인가, 때와 수까지 말하는가",모호하다,경계나 뜻이 흐려 잡히지 않다,"뜻, 경계",경계가 모호하다,약속 시간처럼 일상의 일,thought-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=423130&searchKeywordTo=3,2026-12-29
 해 묵은 것,"세월만 말하는가, 닳은 흔적까지 말하는가",오래되다,지나온 시간이 길다,"가게, 사이, 나무",오래된 가게,헐어 못 쓰게 된 물건,state-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=462354&searchKeywordTo=3,2026-12-29
 해 묵은 것,"세월만 말하는가, 닳은 흔적까지 말하는가",낡다,오래 써서 헐다,"의자, 옷, 집",낡은 의자,남이 아끼는 물건을 말할 때,state-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=61292&searchKeywordTo=3,2026-12-29
+보기 좋다는 칭찬,"겉모습인가 솜씨인가, 밝은가 차분한가",멋지다,보기에 썩 좋고 훌륭하다. 밝고 두루 쓴다,"사람, 하루, 해낸 일",멋진 하루,어디가 그런지 붙이지 않은 한마디 칭찬,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=421534&searchKeywordTo=3,2026-12-30
+보기 좋다는 칭찬,"겉모습인가 솜씨인가, 밝은가 차분한가",멋있다,보기에 썩 좋다. 겉모습과 태도에 쓴다,"사람, 차림, 나이 듦",멋있게 나이 들다,음식이나 날씨,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=115111&searchKeywordTo=3,2026-12-30
+보기 좋다는 칭찬,"겉모습인가 솜씨인가, 밝은가 차분한가",근사하다,그럴듯하게 괜찮다. 차분하고 어른스럽다,"저녁, 차림, 선물",근사한 저녁,숫자와 함께 쓰는 문장,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=401804&searchKeywordTo=3,2026-12-30
+보기 좋다는 칭찬,"겉모습인가 솜씨인가, 밝은가 차분한가",훌륭하다,썩 좋아서 나무랄 곳이 없다. 평가하는 말이다,"솜씨, 작품, 사람됨",훌륭한 솜씨,윗사람을 평가하는 듯한 글,refined-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=507795&searchKeywordTo=3,2026-12-30
+보기 좋다는 칭찬,"겉모습인가 솜씨인가, 밝은가 차분한가",수려하다,빼어나게 아름답다. 글말이다,"산과 물, 문장",수려한 산세,가까운 사이의 대화,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=189530&searchKeywordTo=3,2026-12-30
+대견함,"누가 누구에게 하는 말인가, 무엇을 보고 하는 말인가",대견하다,해낸 모습이 흐뭇하고 자랑스럽다,"자식, 후배, 스스로",대견한 모습,윗사람과 손님,emotion-words.csv,https://opendict.korean.go.kr/dictionary/view?sense_no=125230,2026-12-30
+대견함,"누가 누구에게 하는 말인가, 무엇을 보고 하는 말인가",기특하다,말이나 행동이 놀랍고 귀엽다,"어린아이, 반려동물",기특한 마음,어른과 손님,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=407434&searchKeywordTo=3,2026-12-30
+대견함,"누가 누구에게 하는 말인가, 무엇을 보고 하는 말인가",장하다,어려운 일을 해내 흐뭇하고 자랑스럽다,"졸업, 합격, 완주한 사람",참 장하다,윗사람,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=283506&searchKeywordTo=3,2026-12-30
+대견함,"누가 누구에게 하는 말인가, 무엇을 보고 하는 말인가",갸륵하다,마음씨가 착하고 장하다,"정성, 효심",정성이 갸륵하다,또래 사이의 요즘 대화,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=395777&searchKeywordTo=3,2026-12-30
+소리 없는 작은 웃음,"얼마나 빠른가, 어디가 움직이는가",싱긋,눈과 입을 슬쩍 움직여 가볍게 한 번 웃는다,"눈인사, 장난",싱긋 웃다,오래 번지는 웃음,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=454812&searchKeywordTo=3,2026-12-30
+소리 없는 작은 웃음,"얼마나 빠른가, 어디가 움직이는가",빙긋,입을 벌릴 듯 말 듯 한 번 웃는다,"알아챈 사람, 어른",빙긋 웃어 보이다,소리 내어 터지는 웃음,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=167909&searchKeywordTo=3,2026-12-30
+소리 없는 작은 웃음,"얼마나 빠른가, 어디가 움직이는가",빙그레,입을 약간 벌리고 부드럽게 웃는다. 더 길게 머문다,"부모, 스승",빙그레 웃다,장난스러운 장면,gesture-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=167664&searchKeywordTo=3,2026-12-30
+축하와 빌어 줌,"이미 이룬 일인가, 앞날인가",축하하다,남의 좋은 일을 기뻐하며 인사한다,"생일, 합격, 결혼",졸업을 축하하다,아직 결과가 나오지 않은 일,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=334399&searchKeywordTo=3,2026-12-30
+축하와 빌어 줌,"이미 이룬 일인가, 앞날인가",축복,앞날의 행복을 빈다. 종교의 색이 있다,"결혼, 탄생",축복 속에 자라다,받는 사람의 믿음을 모를 때의 공식 글,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=490353&searchKeywordTo=3,2026-12-30
+축하와 빌어 줌,"이미 이룬 일인가, 앞날인가",기원하다,바라는 일이 이루어지기를 빈다. 격식이 있다,"합격, 건강, 번창",건강을 기원하다,가까운 사이의 문자,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=51099&searchKeywordTo=3,2026-12-30
+축하와 빌어 줌,"이미 이룬 일인가, 앞날인가",빌다,이루어지기를 마음으로 바란다. 쉬운 말이다,"행운, 소원",행운을 빌다,명복처럼 쓰임이 정해진 말과 섞이는 경우,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=438141&searchKeywordTo=3,2026-12-30
+축하와 빌어 줌,"이미 이룬 일인가, 앞날인가",응원하다,곁에서 힘을 북돋운다,"시험, 새 출발, 경기",새 출발을 응원하다,이미 끝난 일,praise-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=264187&searchKeywordTo=3,2026-12-30
+바라보는 경치,"사람 사는 모습까지인가, 높고 넓은가",풍경,자연이나 어떤 곳의 모습. 사람 사는 모습도 담는다,"골목, 창밖, 시장",창밖 풍경,으뜸이라고 힘주어 말하는 문장,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=355663&searchKeywordTo=3,2026-12-30
+바라보는 경치,"사람 사는 모습까지인가, 높고 넓은가",경치,자연의 보기 좋은 모습,"산, 바다, 호수",경치가 좋다,도심 골목과 실내,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=397964&searchKeywordTo=3,2026-12-30
+바라보는 경치,"사람 사는 모습까지인가, 높고 넓은가",풍광,자연의 모습. 넓고 글말이다,"섬, 고원, 해안",섬의 풍광,짧은 안내 문구,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=356254&searchKeywordTo=3,2026-12-30
+바라보는 경치,"사람 사는 모습까지인가, 높고 넓은가",절경,더할 나위 없이 훌륭한 경치,"폭포, 해안 절벽",절경을 마주하다,흔한 공원이나 숙소 마당,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=479386&searchKeywordTo=3,2026-12-30
+바라보는 경치,"사람 사는 모습까지인가, 높고 넓은가",전망,높은 데서 멀리 내다보이는 경치,"객실, 카페, 전망대",전망이 트이다,눈높이에서 보는 길가,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=474935&searchKeywordTo=3,2026-12-30
+모아 둔 돈,"얼마나 큰가, 어디에 쓸 돈인가",목돈,한꺼번에 모인 큰돈,"전세, 등록금, 결혼",목돈을 마련하다,날마다 쓰는 적은 돈,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=425826&searchKeywordTo=3,2026-12-30
+모아 둔 돈,"얼마나 큰가, 어디에 쓸 돈인가",종잣돈,더 큰 일을 벌이려고 모은 밑돈,"투자, 창업",종잣돈을 모으다,다 써 버릴 돈,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=304992&searchKeywordTo=3,2026-12-30
+모아 둔 돈,"얼마나 큰가, 어디에 쓸 돈인가",여윳돈,쓰고 남는 돈,"저축, 취미",여윳돈으로 시작하다,빚을 내어 마련한 돈,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=231050&searchKeywordTo=3,2026-12-30
+모아 둔 돈,"얼마나 큰가, 어디에 쓸 돈인가",비상금,뜻밖의 일에 쓰려고 따로 둔 돈,"여행, 병원, 수리",비상금을 챙기다,쓸 곳이 정해진 돈,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=436962&searchKeywordTo=3,2026-12-30
+모아 둔 돈,"얼마나 큰가, 어디에 쓸 돈인가",용돈,자유롭게 쓰는 적은 돈,"아이, 부모님",용돈을 모으다,살림에 드는 돈,finance-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=242319&searchKeywordTo=3,2026-12-30
+살아 있는 기운,"얼굴인가, 움직임인가, 몸의 힘인가",생기,싱싱하고 힘찬 기운,"얼굴, 눈빛, 꽃",생기가 돌다,북적이는 시장과 거리,beauty-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=438635&searchKeywordTo=3,2026-12-30
+살아 있는 기운,"얼굴인가, 움직임인가, 몸의 힘인가",활기,활발하게 움직이는 기운,"시장, 아침, 팀",활기를 띠다,가만히 쉬는 얼굴,body-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=379709&searchKeywordTo=3,2026-12-30
+살아 있는 기운,"얼굴인가, 움직임인가, 몸의 힘인가",활력,살아 움직이는 힘,"몸, 일상",활력을 되찾다,장소의 분위기,body-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=385075&searchKeywordTo=3,2026-12-30
+뚱한 얼굴,"풀이 죽었나, 성이 났나, 관심이 없나",시무룩하다,못마땅하거나 풀이 죽어 말이 없다,"아이, 진 팀",시무룩한 얼굴,큰 슬픔,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=451039&searchKeywordTo=3,2026-12-30
+뚱한 얼굴,"풀이 죽었나, 성이 났나, 관심이 없나",뾰로통하다,못마땅해 얼굴에 성난 빛이 있다,"아이, 연인",뾰로통한 입술,진짜 화가 난 사람,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=438003&searchKeywordTo=3,2026-12-30
+뚱한 얼굴,"풀이 죽었나, 성이 났나, 관심이 없나",토라지다,마음에 들지 않아 싹 돌아선다,가까운 사이,금세 토라지다,처음 보는 사이,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=495942&searchKeywordTo=3,2026-12-30
+뚱한 얼굴,"풀이 죽었나, 성이 났나, 관심이 없나",시큰둥하다,달갑지 않아 시들하다,"대답, 반응",시큰둥한 대답,윗사람,emotion-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=450803&searchKeywordTo=3,2026-12-30
+불과 물로 익히기,"물인가 김인가 기름인가, 국물을 남기는가",삶다,물에 넣고 끓인다,"국수, 달걀, 나물",국수를 삶다,양념을 배게 하는 요리,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=442006&searchKeywordTo=3,2026-12-30
+불과 물로 익히기,"물인가 김인가 기름인가, 국물을 남기는가",찌다,뜨거운 김으로 익힌다,"만두, 떡, 고구마",갓 쪄 낸 만두,물에 잠기게 익히는 요리,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=490067&searchKeywordTo=3,2026-12-30
+불과 물로 익히기,"물인가 김인가 기름인가, 국물을 남기는가",조리다,양념한 국물에 넣고 바짝 끓여 맛을 배게 한다,"생선, 무, 두부",간장에 조리다,국물을 넉넉히 먹는 요리,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=479015&searchKeywordTo=3,2026-12-30
+불과 물로 익히기,"물인가 김인가 기름인가, 국물을 남기는가",튀기다,끓는 기름에 넣어 익힌다,"닭, 채소, 새우",바삭하게 튀기다,기름을 조금 두르고 익히는 요리,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=346812&searchKeywordTo=3,2026-12-30
+불과 물로 익히기,"물인가 김인가 기름인가, 국물을 남기는가",볶다,기름을 조금 두르고 저으며 익힌다,"밥, 채소, 고기",센 불에 볶다,기름에 잠기게 익히는 요리,food-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=143602&searchKeywordTo=3,2026-12-30
+새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",출시,상품이 시장에 나온다. 알리는 글의 말이다,"제품, 서비스",이번 달 출시,작가의 작품과 전시,work-study-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=336926&searchKeywordTo=3,2026-12-30
+새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",선보이다,처음으로 보여 준다. 부드럽다,"새 옷, 메뉴, 작품",새 메뉴를 선보이다,한 글에서 여러 번 되풀이,work-study-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=180485&searchKeywordTo=3,2026-12-30
+새로 내놓음,"파는 쪽의 말인가, 보는 쪽에 건네는 말인가",개막,공연이나 행사의 막을 연다,"공연, 축제, 대회",개막을 알리다,물건을 파는 일,leisure-words.csv,https://stdict.korean.go.kr/search/searchView.do?word_no=9359&searchKeywordTo=3,2026-12-30
